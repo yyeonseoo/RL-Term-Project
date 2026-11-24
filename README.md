@@ -23,8 +23,8 @@ The course runs in [MuJoCo](https://mujoco.org) through [mjlab](https://github.c
 Requirements: Linux, an NVIDIA GPU with a recent driver, and [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/lab-dream/KW-RL-2026.git
-cd KW-RL-2026
+git clone https://github.com/lab-dream/kw_rl_termprj_2026.git
+cd kw_rl_termprj_2026
 ./setup.sh                 # once: creates .venv (Python 3.11) with pinned packages
 source activate.sh         # every new terminal: activates .venv, cd mission/
 
@@ -87,7 +87,7 @@ The top-left corner shows simulation status (speed, real-time factor).
 ## 2. Project layout
 
 ```
-KW-RL-2026/
+kw_rl_termprj_2026/
 ├── setup.sh, activate.sh       environment setup / activation
 ├── requirements.lock.txt       pinned packages (installed by setup.sh)
 ├── policies/                   put policy files here (not in git; see policies/README.md)
