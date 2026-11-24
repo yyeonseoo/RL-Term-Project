@@ -23,7 +23,7 @@ The course runs in [MuJoCo](https://mujoco.org) through [mjlab](https://github.c
 Requirements: Linux, an NVIDIA GPU with a recent driver, and [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/cwseon27/KW-RL-2026.git
+git clone https://github.com/lab-dream/KW-RL-2026.git
 cd KW-RL-2026
 ./setup.sh                 # once: creates .venv (Python 3.11) with pinned packages
 source activate.sh         # every new terminal: activates .venv, cd mission/
