@@ -1,0 +1,36 @@
+[activate] Python 3.11.18 at /data/kw_rl_termprj_2026/.venv
+===== original_ar0.1 =====
+runs: 16   lap completed: 15/16   goal scored: 15/16   bonus: 0/16
+lap time [s]: mean 135.3  std 68.0  min 91.1  max 353.6   (2.25 min)
+mean splits [s]: 1_rough 18.5  2_stairs 17.9  3_goal 68.9  4_hurdles 25.6  5_to_finish 4.3
+wall hits: mean 6.0 (max 26)   respawns: mean 0.2 (max 2)
+  1 x dnf: stuck (no progress)
+[jitter] saved 19786 steps -> /data/kw_rl_termprj_2026_public/results/jitter/original_ar0.1.npz
+===== final_ar0.5 =====
+=== course summary ===
+runs: 16   lap completed: 16/16   goal scored: 16/16   bonus: 0/16
+lap time [s]: mean 101.8  std 14.4  min 86.1  max 134.1   (1.70 min)
+mean splits [s]: 1_rough 17.3  2_stairs 17.9  3_goal 35.1  4_hurdles 27.1  5_to_finish 4.4
+wall hits: mean 4.6 (max 26)   respawns: mean 0.6 (max 3)
+[jitter] saved 8834 steps -> /data/kw_rl_termprj_2026_public/results/jitter/final_ar0.5.npz
+===== ar1.0 =====
+lap time [s]: mean 205.8  std 91.6  min 112.6  max 442.7   (3.43 min)
+mean splits [s]: 1_rough 25.9  2_stairs 19.6  3_goal 118.8  4_hurdles 35.2  5_to_finish 6.3
+wall hits: mean 32.2 (max 101)   respawns: mean 1.8 (max 5)
+  1 x dnf: stuck (no progress)
+  4 x dnf: missed 3_goal,4_hurdles
+[jitter] saved 27972 steps -> /data/kw_rl_termprj_2026_public/results/jitter/ar1.0.npz
+===== jacobian0.002 =====
+=== course summary ===
+runs: 16   lap completed: 16/16   goal scored: 16/16   bonus: 0/16
+lap time [s]: mean 171.1  std 95.7  min 88.0  max 406.0   (2.85 min)
+mean splits [s]: 1_rough 17.5  2_stairs 16.6  3_goal 74.7  4_hurdles 58.0  5_to_finish 4.3
+wall hits: mean 18.8 (max 62)   respawns: mean 2.6 (max 14)
+[jitter] saved 22406 steps -> /data/kw_rl_termprj_2026_public/results/jitter/jacobian0.002.npz
+       name |       steps | action_rate |  action_acc |    hf_ratio |     qvel_hf |        qacc | qvel_hf_ratio
+original_ar0.1 |      142074 |      0.5921 |      0.0949 |      0.0217 |      0.8958 |     22.1343 |      0.1332
+final_ar0.5 |      113897 |      0.3235 |      0.0540 |      0.0086 |      0.5143 |     17.7331 |      0.1116
+      ar1.0 |      236438 |      0.1705 |      0.0365 |      0.0059 |      0.2831 |     13.7489 |      0.1038
+jacobian0.002 |      161706 |      0.5771 |      0.0873 |      0.0195 |      0.7946 |     21.3408 |      0.1307
+saved /data/kw_rl_termprj_2026_public/results/jitter/jitter_table.csv and /data/kw_rl_termprj_2026_public/results/jitter/jitter_psd.png
+JITTER_DONE

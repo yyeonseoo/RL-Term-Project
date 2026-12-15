@@ -1,0 +1,668 @@
+/data/kw_rl_termprj_2026/.venv/lib/python3.11/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Terrain generation took 0.0226 seconds.
+/data/kw_rl_termprj_2026/.venv/lib/python3.11/site-packages/mjlab/scene/scene.py:68: UserWarning: Entity 'robot' has 2 keyframes; only the first one will be used.
+  self._add_entities()
+Warp 1.12.0 initialized:
+   CUDA Toolkit 12.9, Driver 12.9
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA A100-SXM4-80GB MIG 1g.10gb" (10 GiB, sm_80, mempool enabled)
+   Kernel cache:
+     /data/.cache/warp
+Warp DeprecationWarning: The symbol `warp.context.runtime` will soon be removed from the public API. It can still be accessed from `warp._src.context.runtime` but might be changed or removed without notice.
+Module mujoco_warp._src.smooth 12773d5 load on device 'cuda:0' took 3.31 ms  (cached)
+Module mujoco_warp._src.collision_driver 4d8b905 load on device 'cuda:0' took 0.45 ms  (cached)
+Module _nxn_broadphase__locals__kernel_551438e6 551438e load on device 'cuda:0' took 0.48 ms  (cached)
+Module ccd_hfield_kernel_builder__locals__ccd_hfield_kernel_3ef60c15 3ef60c1 load on device 'cuda:0' took 1.81 ms  (cached)
+Module ccd_hfield_kernel_builder__locals__ccd_hfield_kernel_4f7aad15 4f7aad1 load on device 'cuda:0' took 1.54 ms  (cached)
+Module ccd_hfield_kernel_builder__locals__ccd_hfield_kernel_805aa3fe 805aa3f load on device 'cuda:0' took 1.51 ms  (cached)
+Module ccd_hfield_kernel_builder__locals__ccd_hfield_kernel_8ceb3dd1 8ceb3dd load on device 'cuda:0' took 1.81 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_cadd76e2 cadd76e load on device 'cuda:0' took 1.82 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_3f898e43 3f898e4 load on device 'cuda:0' took 1.63 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_3ac06f76 3ac06f7 load on device 'cuda:0' took 1.76 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_ae6ef30b ae6ef30 load on device 'cuda:0' took 1.36 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_67e250a9 67e250a load on device 'cuda:0' took 1.29 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_904613da 904613d load on device 'cuda:0' took 1.51 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_44d4762a 44d4762 load on device 'cuda:0' took 1.77 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_d7cd06ec d7cd06e load on device 'cuda:0' took 1.43 ms  (cached)
+Module ccd_kernel_builder__locals__ccd_kernel_97e2001d 97e2001 load on device 'cuda:0' took 1.60 ms  (cached)
+Module _primitive_narrowphase__locals__primitive_narrowphase_fe77ffa1 fe77ffa load on device 'cuda:0' took 0.93 ms  (cached)
+Module mujoco_warp._src.constraint abf7b17 load on device 'cuda:0' took 2.11 ms  (cached)
+Module mujoco_warp._src.sensor a122b42 load on device 'cuda:0' took 2.31 ms  (cached)
+Module _actuator_velocity__locals__actuator_velocity_912d2485 3577bae load on device 'cuda:0' took 0.49 ms  (cached)
+Module mujoco_warp._src.passive f6d4bb4 load on device 'cuda:0' took 1.03 ms  (cached)
+Module mujoco_warp._src.forward 6f039ed load on device 'cuda:0' took 0.95 ms  (cached)
+Module mujoco_warp._src.support 343d1ae load on device 'cuda:0' took 0.50 ms  (cached)
+Module mujoco_warp._src.solver f11a68d load on device 'cuda:0' took 1.31 ms  (cached)
+Module solve_init_jaref__locals__kernel_e167d4c9 e167d4c load on device 'cuda:0' took 0.46 ms  (cached)
+Module mul_m_sparse__locals___mul_m_sparse_3795f265 3795f26 load on device 'cuda:0' took 0.48 ms  (cached)
+Module update_constraint_gauss_cost__locals__kernel_6726cad8 6726cad load on device 'cuda:0' took 0.47 ms  (cached)
+Module update_gradient_JTDAJ_sparse_tiled__locals__kernel_fff8e803 a579746 load on device 'cuda:0' took 41.39 ms  (cached)
+Module update_gradient_cholesky_blocked__locals__kernel_bb004999 fbd28cb load on device 'cuda:0' took 216.61 ms  (cached)
+Module linesearch_jv_fused__locals__kernel_b9e40014 b9e4001 load on device 'cuda:0' took 0.51 ms  (cached)
+Module linesearch_prepare_gauss__locals__kernel_00cb1ae5 00cb1ae load on device 'cuda:0' took 0.48 ms  (cached)
+Module _contact_sort__locals__contact_sort_c2bd81ce 47863e6 load on device 'cuda:0' took 0.54 ms  (cached)
+Module mujoco_warp._src.derivative ed5cf13 load on device 'cuda:0' took 0.61 ms  (cached)
+Module reset_data__locals__reset_xfrc_applied_f86f0829 f86f082 load on device 'cuda:0' took 0.46 ms  (cached)
+Module reset_data__locals__reset_qM_1511185b 1511185 load on device 'cuda:0' took 0.42 ms  (cached)
+Module reset_data__locals__reset_mocap_11135362 1113536 load on device 'cuda:0' took 0.59 ms  (cached)
+Module reset_data__locals__reset_contact_76c1c25e 76c1c25 load on device 'cuda:0' took 0.59 ms  (cached)
+Module reset_data__locals__reset_nworld_d108b6ac d108b6a load on device 'cuda:0' took 0.57 ms  (cached)
+
++---------------------------------+
+|         Base Environment        |
++------------------------+--------+
+| Property               | Value  |
++------------------------+--------+
+| Number of environments | 48     |
+| Environment device     | cuda:0 |
+| Environment seed       | None   |
+| Physics step-size      | 0.005  |
+| Environment step-size  | 0.02   |
++------------------------+--------+
+
+[INFO] <EventManager> contains 2 active terms.
++-------------------------------------+
+| Active Event Terms in Mode: 'reset' |
++--------+----------------------------+
+| Index  | Name                       |
++--------+----------------------------+
+|   0    | reset_base                 |
+|   1    | reset_robot_joints         |
+|   2    | reset_ball                 |
++--------+----------------------------+
++---------------------------------------+
+| Active Event Terms in Mode: 'startup' |
++-----------+---------------------------+
+|   Index   | Name                      |
++-----------+---------------------------+
+|     0     | foot_friction             |
+|     1     | encoder_bias              |
+|     2     | base_com                  |
++-----------+---------------------------+
++-----------------------------+
+| Domain Randomization Fields |
++-------+---------------------+
+| Index | Field Name          |
++-------+---------------------+
+|   0   | geom_friction       |
+|   1   | body_ipos           |
+|   2   | body_subtreemass    |
+|   3   | dof_invweight0      |
+|   4   | body_invweight0     |
+|   5   | tendon_length0      |
+|   6   | tendon_invweight0   |
++-------+---------------------+
+
+Module repeat_array_kernel_39317a34 b712927 load on device 'cuda:0' took 0.53 ms  (cached)
+Module repeat_array_kernel_39317a34 b699bd8 load on device 'cuda:0' took 0.49 ms  (cached)
+Module repeat_array_kernel_39317a34 363ede1 load on device 'cuda:0' took 0.51 ms  (cached)
+[INFO] <CommandManager> contains 1 active terms.
++---------------------------------------------+
+|             Active Command Terms            |
++-------+---------------+---------------------+
+| Index | Name          |         Type        |
++-------+---------------+---------------------+
+|   0   | base_velocity | SpinVelocityCommand |
++-------+---------------+---------------------+
+
+[INFO] <ActionManager> contains 1 active terms.
++---------------------------------+
+| Active Action Terms (shape: 23) |
++-------+-----------+-------------+
+| Index | Name      |   Dimension |
++-------+-----------+-------------+
+|   0   | joint_pos |          23 |
++-------+-----------+-------------+
+
+[INFO] <ObservationManager> contains 2 groups.
++-----------------------------------------------------------+
+| Active Observation Terms in Group: 'actor' (shape: (80,)) |
++--------+------------------------+-------------------------+
+| Index  | Name                   |          Shape          |
++--------+------------------------+-------------------------+
+|   0    | base_ang_vel           |      (3,)  ← 1×(3,)     |
+|   1    | projected_gravity      |      (3,)  ← 1×(3,)     |
+|   2    | velocity_commands      |      (3,)  ← 1×(3,)     |
+|   3    | gait_phase             |      (2,)  ← 1×(2,)     |
+|   4    | joint_pos              |     (23,)  ← 1×(23,)    |
+|   5    | joint_vel              |     (23,)  ← 1×(23,)    |
+|   6    | actions                |     (23,)  ← 1×(23,)    |
++--------+------------------------+-------------------------+
++------------------------------------------------------------+
+| Active Observation Terms in Group: 'critic' (shape: (95,)) |
++--------+--------------------------+------------------------+
+| Index  | Name                     |         Shape          |
++--------+--------------------------+------------------------+
+|   0    | base_ang_vel             |     (3,)  ← 1×(3,)     |
+|   1    | projected_gravity        |     (3,)  ← 1×(3,)     |
+|   2    | velocity_commands        |     (3,)  ← 1×(3,)     |
+|   3    | gait_phase               |     (2,)  ← 1×(2,)     |
+|   4    | joint_pos                |    (23,)  ← 1×(23,)    |
+|   5    | joint_vel                |    (23,)  ← 1×(23,)    |
+|   6    | actions                  |    (23,)  ← 1×(23,)    |
+|   7    | base_lin_vel             |     (3,)  ← 1×(3,)     |
+|   8    | foot_height              |     (2,)  ← 1×(2,)     |
+|   9    | foot_air_time            |     (2,)  ← 1×(2,)     |
+|   10   | foot_contact             |     (2,)  ← 1×(2,)     |
+|   11   | foot_contact_forces      |     (6,)  ← 1×(6,)     |
++--------+--------------------------+------------------------+
+
+[INFO] <TerminationManager> contains 0 active terms.
++--------------------------+
+| Active Termination Terms |
++-------+------+-----------+
+| Index | Name |  Time Out |
++-------+------+-----------+
++-------+------+-----------+
+
+[INFO] <RewardManager> contains 24 active terms.
++--------------------------------------------------+
+|               Active Reward Terms                |
++-------+--------------------------------+---------+
+| Index | Name                           |  Weight |
++-------+--------------------------------+---------+
+|   0   | track_linear_velocity          |     1.2 |
+|   1   | track_angular_velocity         |     1.5 |
+|   2   | upright                        |     1.0 |
+|   3   | dof_pos_limits                 |    -5.0 |
+|   4   | action_rate_l2                 |    -0.1 |
+|   5   | foot_clearance                 |    -2.0 |
+|   6   | foot_slip                      |    -0.1 |
+|   7   | feet_lateral_separation        |    -1.0 |
+|   8   | soft_landing                   | -0.0005 |
+|   9   | termination_penalty            |   -50.0 |
+|   10  | gait_contact_swing_tracking    |     0.5 |
+|   11  | base_height                    |   -10.0 |
+|   12  | lin_vel_z_l2                   |    -0.5 |
+|   13  | ang_vel_xy_l2                  |    -0.1 |
+|   14  | flat_orientation_l2            |    -5.0 |
+|   15  | dof_acc_l2                     |  -5e-07 |
+|   16  | dof_torques_l2                 |  -3e-06 |
+|   17  | joint_deviation_hip            |    -0.5 |
+|   18  | joint_deviation_arms           |    -0.1 |
+|   19  | joint_deviation_shoulder_pitch |   -0.25 |
+|   20  | joint_deviation_elbow          |    -0.1 |
+|   21  | joint_deviation_arm_lateral    |    -0.5 |
+|   22  | joint_deviation_torso          |    -1.0 |
+|   23  | self_collisions                |    -1.0 |
++-------+--------------------------------+---------+
+
+[INFO] <NullCurriculumManager> (inactive)
+[INFO] <MetricsManager> contains 1 active terms.
++-------------------------+
+|   Active Metrics Terms  |
++-------+-----------------+
+| Index | Name            |
++-------+-----------------+
+|   0   | mean_action_acc |
++-------+-----------------+
+
+Module mujoco_warp._src.io b0ffa0e load on device 'cuda:0' took 1.58 ms  (cached)
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ('actor',)
+	 critic :  ('critic',)
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=80, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=23, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (mlp): MLP(
+    (0): Linear(in_features=95, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+[course] L=9.33 m  low hurdle=0.143 m  high hurdle=0.35 m  step=0.11 m
+[course] driver=custom  policy=../models/scr_ar0.5.pt  envs=48  fall=respawn  csv=../course/results/final_clean/n0_a.csv
+[env 01] [lap] START (crossed x = 1.0 m)
+[env 28] [lap] START (crossed x = 1.0 m)
+[env 12] [lap] START (crossed x = 1.0 m)
+[env 32] [lap] START (crossed x = 1.0 m)
+[env 31] [lap] START (crossed x = 1.0 m)
+[env 43] [lap] START (crossed x = 1.0 m)
+[env 11] [lap] START (crossed x = 1.0 m)
+[env 34] [lap] START (crossed x = 1.0 m)
+[env 37] [lap] START (crossed x = 1.0 m)
+[env 20] [lap] START (crossed x = 1.0 m)
+[env 41] [lap] START (crossed x = 1.0 m)
+[env 30] [lap] START (crossed x = 1.0 m)
+[env 45] [lap] START (crossed x = 1.0 m)
+[env 04] [lap] START (crossed x = 1.0 m)
+[env 07] [lap] START (crossed x = 1.0 m)
+[env 18] [lap] START (crossed x = 1.0 m)
+[env 22] [lap] START (crossed x = 1.0 m)
+[env 03] [lap] START (crossed x = 1.0 m)
+[env 21] [lap] START (crossed x = 1.0 m)
+[env 27] [lap] START (crossed x = 1.0 m)
+[env 29] [lap] START (crossed x = 1.0 m)
+[env 38] [lap] START (crossed x = 1.0 m)
+[env 06] [lap] START (crossed x = 1.0 m)
+[env 16] [lap] START (crossed x = 1.0 m)
+[env 25] [lap] START (crossed x = 1.0 m)
+[env 36] [lap] START (crossed x = 1.0 m)
+[env 40] [lap] START (crossed x = 1.0 m)
+[env 42] [lap] START (crossed x = 1.0 m)
+[env 44] [lap] START (crossed x = 1.0 m)
+[env 05] [lap] START (crossed x = 1.0 m)
+[env 08] [lap] START (crossed x = 1.0 m)
+[env 14] [lap] START (crossed x = 1.0 m)
+[env 39] [lap] START (crossed x = 1.0 m)
+[env 00] [lap] START (crossed x = 1.0 m)
+[env 09] [lap] START (crossed x = 1.0 m)
+[env 19] [lap] START (crossed x = 1.0 m)
+[env 26] [lap] START (crossed x = 1.0 m)
+[env 33] [lap] START (crossed x = 1.0 m)
+[env 35] [lap] START (crossed x = 1.0 m)
+[env 15] [lap] START (crossed x = 1.0 m)
+[env 17] [lap] START (crossed x = 1.0 m)
+[env 24] [lap] START (crossed x = 1.0 m)
+[env 46] [lap] START (crossed x = 1.0 m)
+[env 13] [lap] START (crossed x = 1.0 m)
+[env 10] [lap] START (crossed x = 1.0 m)
+[env 47] [lap] START (crossed x = 1.0 m)
+[env 23] [lap] START (crossed x = 1.0 m)
+[env 02] [lap] START (crossed x = 1.0 m)
+[env 28] [lap] CP1 rough terrain    14.56s
+[env 01] [lap] CP1 rough terrain    15.64s
+[env 12] [lap] CP1 rough terrain    15.60s
+[env 06] [lap] CP1 rough terrain    15.50s
+[env 32] [lap] CP1 rough terrain    15.80s
+[env 34] [lap] CP1 rough terrain    15.80s
+[env 31] [lap] CP1 rough terrain    16.10s
+[env 41] [lap] CP1 rough terrain    16.22s
+[env 20] [lap] CP1 rough terrain    16.32s
+[env 11] [lap] CP1 rough terrain    16.36s
+[env 37] [lap] CP1 rough terrain    16.38s
+[env 40] [lap] CP1 rough terrain    16.60s
+[env 03] [lap] CP1 rough terrain    16.70s
+[env 14] [lap] CP1 rough terrain    16.76s
+[env 18] [lap] CP1 rough terrain    16.82s
+[env 30] [lap] CP1 rough terrain    16.98s
+[env 42] [lap] CP1 rough terrain    17.12s
+[env 19] [lap] CP1 rough terrain    17.10s
+[env 22] [lap] CP1 rough terrain    17.26s
+[env 07] [lap] CP1 rough terrain    17.38s
+[env 43] [lap] CP1 rough terrain    17.54s
+[env 44] [lap] CP1 rough terrain    17.42s
+[env 04] [lap] CP1 rough terrain    17.48s
+[env 27] [lap] CP1 rough terrain    17.46s
+[env 38] [lap] CP1 rough terrain    17.48s
+[env 25] [lap] CP1 rough terrain    17.88s
+[env 36] [lap] CP1 rough terrain    17.96s
+[env 39] [lap] CP1 rough terrain    17.94s
+[env 16] [lap] CP1 rough terrain    18.00s
+[env 46] [lap] CP1 rough terrain    18.12s
+[env 00] [lap] CP1 rough terrain    18.22s
+[env 17] [lap] CP1 rough terrain    18.32s
+[env 09] [lap] CP1 rough terrain    18.46s
+[env 13] [lap] CP1 rough terrain    18.48s
+[env 05] [lap] CP1 rough terrain    18.60s
+[env 15] [lap] CP1 rough terrain    18.54s
+[env 45] [lap] CP1 rough terrain    19.14s
+[env 26] [lap] CP1 rough terrain    19.12s
+[env 08] [lap] CP1 rough terrain    19.66s
+[env 33] [lap] CP1 rough terrain    19.76s
+[env 24] [lap] CP1 rough terrain    20.92s
+[env 23] [lap] CP1 rough terrain    21.20s
+[env 10] [lap] CP1 rough terrain    22.26s
+[env 02] [lap] CP1 rough terrain    22.68s
+[env 29] [lap] CP1 rough terrain    26.28s
+[env 21] [lap] CP1 rough terrain    26.40s
+[env 35] [lap] CP1 rough terrain    27.62s
+[course] sim     30s  done 0/48  wall   128s
+[env 28] [lap] CP2 stairs           29.66s
+[env 12] [lap] CP2 stairs           30.30s
+[env 31] [lap] CP2 stairs           31.64s
+[env 01] [lap] CP2 stairs           31.78s
+[env 32] [lap] CP2 stairs           31.78s
+[env 41] [lap] CP2 stairs           32.24s
+[env 20] [lap] CP2 stairs           32.40s
+[env 30] [lap] CP2 stairs           32.72s
+[env 37] [lap] CP2 stairs           33.06s
+[env 06] [lap] CP2 stairs           33.06s
+[env 34] [lap] CP2 stairs           33.74s
+[env 43] [lap] CP2 stairs           33.88s
+[env 40] [lap] CP2 stairs           33.82s
+[env 11] [lap] CP2 stairs           33.94s
+[env 38] [lap] CP2 stairs           33.88s
+[env 04] [lap] CP2 stairs           33.92s
+[env 36] [lap] CP2 stairs           33.98s
+[env 03] [lap] CP2 stairs           34.26s
+[env 14] [lap] CP2 stairs           34.44s
+[env 44] [lap] CP2 stairs           34.48s
+[env 18] [lap] CP2 stairs           34.60s
+[env 22] [lap] CP2 stairs           34.64s
+[env 07] [lap] CP2 stairs           34.74s
+[env 25] [lap] CP2 stairs           34.72s
+[env 27] [lap] CP2 stairs           35.22s
+[env 13] [lap] CP2 stairs           35.24s
+[env 00] [lap] CP2 stairs           35.58s
+[env 42] [lap] CP2 stairs           35.72s
+[env 46] [lap] CP2 stairs           36.24s
+[env 16] [lap] CP2 stairs           36.52s
+[env 09] [lap] CP2 stairs           36.52s
+[env 39] [lap] CP2 stairs           36.62s
+[env 19] [lap] CP2 stairs           37.10s
+[env 15] [lap] CP2 stairs           37.52s
+[env 08] [lap] CP2 stairs           38.64s
+[env 33] [lap] CP2 stairs           38.78s
+[env 26] [lap] CP2 stairs           38.90s
+[env 17] [lap] CP2 stairs           39.04s
+[env 24] [lap] CP2 stairs           39.72s
+[env 23] [lap] CP2 stairs           41.58s
+[env 45] [lap] fell at (9.62, 2.00)
+[env 45] [lap] fell at (9.70, 2.16)
+[env 10] [lap] CP2 stairs           43.18s
+[env 45] [lap] respawn #1 at (9.56, 2.29)
+[env 21] [lap] CP2 stairs           45.70s
+[env 35] [lap] CP2 stairs           48.02s
+[env 05] [lap] CP2 stairs           48.88s
+[env 47] [lap] CP1 rough terrain    52.74s
+[env 02] [lap] CP2 stairs           53.50s
+[env 29] [lap] CP2 stairs           57.68s
+[course] sim     60s  done 0/48  wall   245s
+[env 28] [lap] GOAL!  t=  63.22s
+[env 28] [lap] CP3 goal             63.22s
+[env 45] [lap] CP2 stairs           63.90s
+[env 01] [lap] GOAL!  t=  65.04s
+[env 01] [lap] CP3 goal             65.04s
+[env 31] [lap] GOAL!  t=  65.78s
+[env 31] [lap] CP3 goal             65.78s
+[env 41] [lap] GOAL!  t=  65.90s
+[env 41] [lap] CP3 goal             65.90s
+[env 32] [lap] GOAL!  t=  66.22s
+[env 32] [lap] CP3 goal             66.22s
+[env 11] [lap] GOAL!  t=  66.42s
+[env 11] [lap] CP3 goal             66.42s
+[env 30] [lap] GOAL!  t=  67.34s
+[env 30] [lap] CP3 goal             67.34s
+[env 37] [lap] GOAL!  t=  67.52s
+[env 37] [lap] CP3 goal             67.52s
+[env 43] [lap] GOAL!  t=  67.64s
+[env 43] [lap] CP3 goal             67.64s
+[env 20] [lap] GOAL!  t=  67.78s
+[env 20] [lap] CP3 goal             67.78s
+[env 40] [lap] GOAL!  t=  68.06s
+[env 40] [lap] CP3 goal             68.06s
+[env 34] [lap] GOAL!  t=  68.36s
+[env 34] [lap] CP3 goal             68.36s
+[env 03] [lap] GOAL!  t=  68.94s
+[env 03] [lap] CP3 goal             68.94s
+[env 27] [lap] GOAL!  t=  69.34s
+[env 27] [lap] CP3 goal             69.34s
+[env 25] [lap] GOAL!  t=  69.44s
+[env 25] [lap] CP3 goal             69.44s
+[env 14] [lap] GOAL!  t=  69.50s
+[env 14] [lap] CP3 goal             69.50s
+[env 07] [lap] GOAL!  t=  69.76s
+[env 07] [lap] CP3 goal             69.76s
+[env 22] [lap] GOAL!  t=  69.78s
+[env 22] [lap] CP3 goal             69.78s
+[env 18] [lap] GOAL!  t=  69.98s
+[env 18] [lap] CP3 goal             69.98s
+[env 04] [lap] GOAL!  t=  70.18s
+[env 04] [lap] CP3 goal             70.18s
+[env 36] [lap] GOAL!  t=  70.24s
+[env 36] [lap] CP3 goal             70.24s
+[env 42] [lap] GOAL!  t=  70.40s
+[env 42] [lap] CP3 goal             70.40s
+[env 00] [lap] GOAL!  t=  70.88s
+[env 00] [lap] CP3 goal             70.88s
+[env 44] [lap] GOAL!  t=  71.02s
+[env 44] [lap] CP3 goal             71.02s
+[env 16] [lap] GOAL!  t=  71.46s
+[env 16] [lap] CP3 goal             71.46s
+[env 46] [lap] GOAL!  t=  72.38s
+[env 46] [lap] CP3 goal             72.38s
+[env 13] [lap] GOAL!  t=  72.42s
+[env 13] [lap] CP3 goal             72.42s
+[env 19] [lap] GOAL!  t=  72.56s
+[env 19] [lap] CP3 goal             72.56s
+[env 09] [lap] GOAL!  t=  72.78s
+[env 09] [lap] CP3 goal             72.78s
+[env 33] [lap] GOAL!  t=  74.50s
+[env 33] [lap] CP3 goal             74.50s
+[env 26] [lap] GOAL!  t=  75.24s
+[env 26] [lap] CP3 goal             75.24s
+[env 24] [lap] GOAL!  t=  75.78s
+[env 24] [lap] CP3 goal             75.78s
+[env 28] [lap] CP4 low hurdles      76.72s
+[env 08] [lap] GOAL!  t=  77.16s
+[env 08] [lap] CP3 goal             77.16s
+[env 47] [lap] fell at (9.33, 1.51)
+[env 47] [lap] respawn #1 at (9.40, 1.20)
+[env 10] [lap] GOAL!  t=  79.94s
+[env 10] [lap] CP3 goal             79.94s
+[env 28] [lap] LAP FINISHED    80.58s  (1.34 min)
+[env 21] [lap] GOAL!  t=  80.40s
+[env 21] [lap] CP3 goal             80.40s
+[env 34] [lap] fell at (0.16, 4.45)
+[env 34] [lap] fell at (0.27, 3.96)
+[env 23] [lap] GOAL!  t=  81.70s
+[env 23] [lap] CP3 goal             81.70s
+[env 34] [lap] respawn #1 at (0.06, 3.69)
+[env 31] [lap] CP4 low hurdles      84.58s
+[env 32] [lap] CP4 low hurdles      85.02s
+[env 35] [lap] GOAL!  t=  84.80s
+[env 35] [lap] CP3 goal             84.80s
+[env 12] [lap] GOAL!  t=  85.04s
+[env 12] [lap] CP3 goal             85.04s
+[env 15] [lap] GOAL!  t=  84.90s
+[env 15] [lap] CP3 goal             84.90s
+[env 01] [lap] CP4 low hurdles      85.28s
+[env 20] [lap] CP4 low hurdles      86.52s
+[env 11] [lap] CP4 low hurdles      86.56s
+[env 40] [lap] CP4 low hurdles      87.26s
+[env 43] [lap] CP4 low hurdles      87.50s
+[env 30] [lap] CP4 low hurdles      87.74s
+[course] sim     90s  done 0/48  wall   365s
+[env 41] [lap] CP4 low hurdles      87.94s
+[env 36] [lap] fell at (0.13, 2.45)
+[env 36] [lap] CP4 low hurdles      88.06s
+[env 42] [lap] CP4 low hurdles      88.12s
+[env 37] [lap] CP4 low hurdles      88.82s
+[env 31] [lap] LAP FINISHED    88.88s  (1.48 min)
+[env 36] [lap] respawn #1 at (0.13, 1.05)
+[env 32] [lap] LAP FINISHED    89.08s  (1.48 min)
+[env 01] [lap] LAP FINISHED    89.44s  (1.49 min)
+[env 04] [lap] fell at (0.15, 3.51)
+[env 34] [lap] CP4 low hurdles      90.48s
+[env 16] [lap] CP4 low hurdles      90.40s
+[env 20] [lap] LAP FINISHED    90.62s  (1.51 min)
+[env 04] [lap] respawn #1 at (0.15, 3.53)
+[env 11] [lap] LAP FINISHED    90.88s  (1.51 min)
+[env 09] [lap] fell at (0.30, 5.64)
+[env 27] [lap] CP4 low hurdles      91.54s
+[env 29] [lap] GOAL!  t=  91.60s
+[env 29] [lap] CP3 goal             91.60s
+[env 43] [lap] LAP FINISHED    91.80s  (1.53 min)
+[env 40] [lap] LAP FINISHED    91.74s  (1.53 min)
+[env 07] [lap] CP4 low hurdles      91.92s
+[env 30] [lap] LAP FINISHED    92.16s  (1.54 min)
+[env 09] [lap] respawn #1 at (0.22, 6.08)
+[env 41] [lap] LAP FINISHED    92.42s  (1.54 min)
+[env 18] [lap] CP4 low hurdles      92.68s
+[env 42] [lap] LAP FINISHED    92.66s  (1.54 min)
+[env 37] [lap] LAP FINISHED    93.12s  (1.55 min)
+[env 13] [lap] CP4 low hurdles      93.16s
+[env 25] [lap] CP4 low hurdles      93.60s
+[env 19] [lap] CP4 low hurdles      93.62s
+[env 03] [lap] CP4 low hurdles      93.72s
+[env 34] [lap] LAP FINISHED    94.82s  (1.58 min)
+[env 00] [lap] CP4 low hurdles      94.76s
+[env 44] [lap] CP4 low hurdles      94.86s
+[env 36] [lap] LAP FINISHED    94.94s  (1.58 min)
+[env 16] [lap] LAP FINISHED    94.96s  (1.58 min)
+[env 02] [lap] GOAL!  t=  95.04s
+[env 02] [lap] CP3 goal             95.04s
+[env 27] [lap] LAP FINISHED    96.06s  (1.60 min)
+[env 07] [lap] LAP FINISHED    96.36s  (1.61 min)
+[env 18] [lap] LAP FINISHED    97.16s  (1.62 min)
+[env 46] [lap] CP4 low hurdles      97.52s
+[env 13] [lap] LAP FINISHED    97.96s  (1.63 min)
+[env 25] [lap] LAP FINISHED    98.22s  (1.64 min)
+[env 03] [lap] LAP FINISHED    98.28s  (1.64 min)
+[env 19] [lap] LAP FINISHED    98.28s  (1.64 min)
+[env 24] [lap] CP4 low hurdles      98.32s
+[env 45] [lap] GOAL!  t=  98.54s
+[env 45] [lap] CP3 goal             98.54s
+[env 33] [lap] CP4 low hurdles      98.92s
+[env 44] [lap] LAP FINISHED    99.46s  (1.66 min)
+[env 00] [lap] LAP FINISHED    99.44s  (1.66 min)
+[env 15] [lap] fell at (0.26, 7.29)
+[env 22] [lap] CP4 low hurdles      99.86s
+[env 04] [lap] CP4 low hurdles     100.32s
+[env 15] [lap] respawn #1 at (0.19, 7.40)
+[env 08] [lap] CP4 low hurdles     100.94s
+[env 14] [lap] CP4 low hurdles     101.72s
+[env 46] [lap] LAP FINISHED   102.36s  (1.71 min)
+[env 24] [lap] LAP FINISHED   103.08s  (1.72 min)
+[env 33] [lap] LAP FINISHED   103.64s  (1.73 min)
+[env 10] [lap] fell at (0.17, 3.43)
+[env 09] [lap] CP4 low hurdles     104.20s
+[env 22] [lap] LAP FINISHED   104.40s  (1.74 min)
+[env 04] [lap] LAP FINISHED   104.82s  (1.75 min)
+[env 21] [lap] CP4 low hurdles     104.98s
+[env 10] [lap] respawn #1 at (0.09, 3.43)
+[env 12] [lap] CP4 low hurdles     105.44s
+[env 08] [lap] LAP FINISHED   105.54s  (1.76 min)
+[env 14] [lap] LAP FINISHED   106.38s  (1.77 min)
+[env 26] [lap] CP4 low hurdles     106.84s
+[env 23] [lap] CP4 low hurdles     107.00s
+[env 09] [lap] LAP FINISHED   108.92s  (1.82 min)
+[env 21] [lap] LAP FINISHED   109.50s  (1.82 min)
+[env 12] [lap] LAP FINISHED   109.76s  (1.83 min)
+[env 02] [lap] fell at (-0.14, 7.31)
+[env 35] [lap] CP4 low hurdles     110.62s
+[env 02] [lap] respawn #1 at (-0.27, 7.30)
+[env 26] [lap] LAP FINISHED   111.52s  (1.86 min)
+[env 23] [lap] LAP FINISHED   112.02s  (1.87 min)
+[env 29] [lap] CP4 low hurdles     113.36s
+[env 10] [lap] fell at (-0.14, 3.56)
+[env 15] [lap] CP4 low hurdles     115.02s
+[env 47] [lap] CP2 stairs          115.10s
+[env 10] [lap] respawn #2 at (0.12, 3.64)
+[env 35] [lap] LAP FINISHED   115.30s  (1.92 min)
+[course] sim    120s  done 0/48  wall   487s
+[env 45] [lap] CP4 low hurdles     119.24s
+[env 06] [lap] GOAL!  t= 119.20s
+[env 06] [lap] CP3 goal            119.20s
+[env 15] [lap] LAP FINISHED   119.64s  (1.99 min)
+[env 29] [lap] LAP FINISHED   120.10s  (2.00 min)
+[env 28] [lap] bonus failed: bonus timeout
+[env 10] [lap] CP4 low hurdles     120.44s
+[env 02] [lap] fell at (0.30, 5.52)
+[env 45] [lap] LAP FINISHED   123.66s  (2.06 min)
+[env 02] [lap] respawn #2 at (0.29, 5.56)
+[env 10] [lap] LAP FINISHED   125.26s  (2.09 min)
+[env 31] [lap] bonus failed: bonus timeout
+[env 32] [lap] bonus failed: bonus timeout
+[env 01] [lap] bonus failed: bonus timeout
+[env 20] [lap] bonus failed: bonus timeout
+[env 11] [lap] bonus failed: bonus timeout
+[env 43] [lap] bonus failed: bonus timeout
+[env 40] [lap] bonus failed: bonus timeout
+[env 30] [lap] bonus failed: bonus timeout
+[env 41] [lap] bonus failed: bonus timeout
+[env 42] [lap] bonus failed: bonus timeout
+[env 37] [lap] bonus failed: bonus timeout
+[env 34] [lap] bonus failed: bonus timeout
+[env 36] [lap] bonus failed: bonus timeout
+[env 16] [lap] bonus failed: bonus timeout
+[env 27] [lap] bonus failed: bonus timeout
+[env 07] [lap] bonus failed: bonus timeout
+[env 18] [lap] bonus failed: bonus timeout
+[env 13] [lap] bonus failed: bonus timeout
+[env 25] [lap] bonus failed: bonus timeout
+[env 03] [lap] bonus failed: bonus timeout
+[env 19] [lap] bonus failed: bonus timeout
+[env 44] [lap] bonus failed: bonus timeout
+[env 00] [lap] bonus failed: bonus timeout
+[env 02] [lap] CP4 low hurdles     139.44s
+[env 46] [lap] bonus failed: bonus timeout
+[env 24] [lap] bonus failed: bonus timeout
+[env 33] [lap] bonus failed: bonus timeout
+[env 22] [lap] bonus failed: bonus timeout
+[env 02] [lap] LAP FINISHED   144.38s  (2.41 min)
+[env 04] [lap] bonus failed: bonus timeout
+[env 08] [lap] bonus failed: bonus timeout
+[env 14] [lap] bonus failed: bonus timeout
+[env 06] [lap] fell at (0.04, 5.54)
+[course] sim    150s  done 31/48  wall   609s
+[env 06] [lap] respawn #1 at (0.11, 5.50)
+[env 09] [lap] bonus failed: bonus timeout
+[env 21] [lap] bonus failed: bonus timeout
+[env 12] [lap] bonus failed: bonus timeout
+[env 26] [lap] bonus failed: bonus timeout
+[env 23] [lap] bonus failed: bonus timeout
+[env 47] [lap] GOAL!  t= 153.14s
+[env 47] [lap] CP3 goal            153.14s
+[env 35] [lap] bonus failed: bonus timeout
+[env 06] [lap] fell at (0.02, 3.56)
+[env 15] [lap] bonus failed: bonus timeout
+[env 06] [lap] respawn #2 at (0.05, 3.64)
+[env 29] [lap] bonus failed: bonus timeout
+[env 45] [lap] bonus failed: bonus timeout
+[env 10] [lap] bonus failed: bonus timeout
+[env 06] [lap] CP4 low hurdles     168.22s
+[env 06] [lap] LAP FINISHED   172.60s  (2.88 min)
+[course] sim    180s  done 41/48  wall   734s
+[env 47] [lap] CP4 low hurdles     177.62s
+[env 47] [lap] LAP FINISHED   182.54s  (3.04 min)
+[env 02] [lap] bonus failed: bonus timeout
+[course] sim    210s  done 42/48  wall   855s
+[env 17] [lap] GOAL!  t= 210.32s
+[env 17] [lap] CP3 goal            210.32s
+[env 06] [lap] bonus failed: bonus timeout
+[env 47] [lap] bonus failed: bonus timeout
+[env 17] [lap] CP4 low hurdles     230.16s
+[env 05] [lap] GOAL!  t= 233.42s
+[env 05] [lap] CP3 goal            233.42s
+[env 17] [lap] LAP FINISHED   234.76s  (3.91 min)
+[course] sim    240s  done 44/48  wall   980s
+[env 05] [lap] CP4 low hurdles     257.90s
+[env 05] [lap] LAP FINISHED   262.52s  (4.38 min)
+[course] sim    270s  done 44/48  wall  1105s
+[env 17] [lap] bonus failed: bonus timeout
+[course] sim    300s  done 45/48  wall  1226s
+[env 05] [lap] bonus failed: bonus timeout
+[course] sim    330s  done 46/48  wall  1315s
+[env 39] [lap] fell at (-0.02, 6.70)
+[env 39] [lap] respawn #1 at (0.23, 6.87)
+[course] sim    360s  done 46/48  wall  1401s
+[course] sim    390s  done 46/48  wall  1463s
+[course] sim    420s  done 46/48  wall  1504s
+[course] sim    450s  done 46/48  wall  1545s
+[env 39] [lap] GOAL!  t= 462.90s
+[env 39] [lap] CP3 goal            462.90s
+[course] sim    480s  done 46/48  wall  1584s
+[env 39] [lap] CP4 low hurdles     486.08s
+[env 38] [lap] crossed the lap line at 488.50s but missed: ['3_goal', '4_hurdles'] -> DNF
+[env 39] [lap] LAP FINISHED   490.74s  (8.18 min)
+[course] sim    510s  done 47/48  wall  1623s
+[env 39] [lap] bonus failed: bonus timeout
+
+=== course summary ===
+runs: 48   lap completed: 47/48   goal scored: 47/48   bonus: 0/48
+lap time [s]: mean 119.6  std 64.8  min 80.6  max 490.7   (1.99 min)
+mean splits [s]: 1_rough 19.0  2_stairs 20.1  3_goal 51.6  4_hurdles 24.3  5_to_finish 4.6
+wall hits: mean 5.5 (max 64)   respawns: mean 0.3 (max 2)
+  1 x dnf: missed 3_goal,4_hurdles

@@ -1,3 +1,102 @@
+# K1 휴머노이드 장애물 코스 완주 + 관절 명령 떨림 줄이기 (강화학습 텀프로젝트)
+
+K1 휴머노이드가 시뮬레이션에서 험지, 계단, 공 넣기, 낮은 허들을 지나 결승선까지 달리는 과제입니다.
+걷기는 강화학습(PPO) 정책이, 어디로 얼마나 빨리 걸을지는 규칙 기반 드라이버가 정합니다.
+
+이 프로젝트에서 한 일은 두 가지입니다.
+
+1. **떨림 줄이기 (제안 방법)**: 강화학습 정책이 관절 명령을 떨면서 내는 문제를, 보상의 행동 변화 벌점
+   `-w * ||a(t) - a(t-1)||^2`의 가중치 w를 키워 처음부터 다시 학습하는 방법으로 줄였습니다.
+   비교 대상으로 행동 야코비안 벌점(Xie et al. 2026, arXiv 2602.18312)도 같은 조건으로 학습했습니다.
+2. **코스 완주**: 공 넣기 실패의 원인(공이 발에 맞아 튀는 것)을 측정으로 찾고, 드라이버를 고쳐 실패를 크게 줄였습니다.
+
+## 결과 요약
+
+최종 정책(`models/final_ar0.5.pt`)과 최종 드라이버, 시연과 같은 조건(spawn noise 0)으로 432판을 돌렸습니다.
+
+| 완주 | 5분 안 완주 | 평균 랩타임 | 실패 원인 |
+|---|---|---|---|
+| 425/432 (98.4%) | 419/432 (97.0%) | 약 110초 | 공 넣기 시간 초과 5판, 험지 끼임 2판 |
+
+떨림 비교(정책마다 코스 16판, 다리 12관절, 걷는 구간):
+
+| 정책 (행동 변화 벌점) | 명령 변화량 | 관절속도 고주파(6 Hz 이상) | 관절 가속도 | 완주 | 평균 랩타임 |
+|---|---|---|---|---|---|
+| 원본 (-0.1) | 0.592 | 0.896 | 22.1 | 15/16 | 135.3초 |
+| **최종 (-0.5)** | **0.324** | **0.514** | **17.7** | **16/16** | **101.8초** |
+| -1.0 | 0.170 | 0.283 | 13.7 | 11/16 | 205.8초 |
+| -0.1에서 -1.0으로 점점 키움 | 0.225 | 0.384 | 16.0 | 16/16 | 166.9초 |
+| 야코비안 벌점 0.002 | 0.577 | 0.795 | 21.3 | 16/16 | 171.1초 |
+| 야코비안 벌점 0.01 | 0.353 | 0.537 | 18.0 | 7/16 | 202.3초 |
+
+## 1. 설치
+
+테스트한 환경: Ubuntu 24.04 / 22.04, NVIDIA GPU(드라이버 설치 필요), Python 3.11(아래 스크립트가 자동 설치).
+
+```bash
+# uv (파이썬 패키지 관리자) 설치: 처음 한 번
+curl -LsSf https://astral.sh/uv/install.sh | sh
+source ~/.bashrc          # 또는 터미널을 새로 열기
+
+git clone https://github.com/yyeonseoo/RL-Term-Project.git
+cd RL-Term-Project
+./setup.sh                # 처음 한 번: .venv(Python 3.11)와 패키지 설치
+```
+
+## 2. 시연
+
+```bash
+./demo.sh                 # MuJoCo 화면에서 최종 정책 + 최종 드라이버로 코스 한 바퀴
+```
+
+처음 실행할 때 GPU 커널을 컴파일하느라 1~2분 걸립니다(두 번째부터는 빠름).
+화면 키: `R` 넘어진 로봇 다시 세우기, `Enter` 새 판 시작, `Space` 일시정지.
+넘어지면 1초 뒤 자동으로 다시 세웁니다.
+
+화면 없이 설치만 확인하려면 `./demo.sh --no-viewer` (코스 1판을 돌리고 랩타임을 출력합니다).
+
+## 3. 실험 재현
+
+```bash
+source activate.sh && cd ..                      # .venv 활성화 (저장소 루트에서 실행)
+bash course/evaluate.sh 48 3                     # 코스 완주: 48판 x 3번, 결과 results/course/
+bash jitter/evaluate.sh                          # 떨림: 정책마다 16판, 결과 results/jitter/
+
+# 학습 (처음부터 5300번, GPU 1개에서 수 시간)
+AR=-0.5 RUN=ar0.5 python jitter/train.py                     # 최종 정책
+AR=-1.0 RUN=ar1.0 python jitter/train.py
+AR_START=-0.1 AR=-1.0 RUN=ar_ramp python jitter/train.py     # 벌점을 0.1에서 1.0으로 점점 키우기
+JAC=0.002 RUN=jacobian0.002 python jitter/train.py           # 비교: 행동 야코비안 벌점
+```
+
+Kaggle(GPU T4 x2)에서 학습할 때는 `jitter/kaggle_train.ipynb`를 씁니다.
+
+## 4. 폴더
+
+```
+demo.sh                 시연 실행
+models/                 학습한 정책 (rsl_rl 체크포인트)
+  final_ar0.5.pt          최종 정책: 행동 변화 벌점 0.5
+  original_ar0.1.pt       과제 기본 설정(벌점 0.1)으로 학습한 정책
+  ar1.0.pt, ar_ramp.pt    비교: 벌점 1.0, 벌점 점점 키우기
+  jacobian*.pt            비교: 행동 야코비안 벌점
+course/
+  driver.py               코스 완주 드라이버 (무엇을 왜 바꿨는지 파일 맨 위에 설명)
+  evaluate.sh             코스 반복 측정
+jitter/
+  train.py                학습 (벌점 가중치 / 점점 키우기 / 야코비안 벌점)
+  record_policy.py        측정용: 코스를 돌며 관절 명령과 관절 속도를 기록
+  analyze.py              떨림 지표 계산, 표와 그래프
+  evaluate.sh             떨림 측정
+  kaggle_train.ipynb      Kaggle 학습 노트북
+results/                측정 결과 표와 그래프
+mission/, third_party/, tools/, policies/   과제 원본 (수정하지 않음)
+```
+
+---
+
+아래는 과제 원본 README입니다.
+
 # K1 Humanoid Mission Race — RL Term Project
 
 Teach the **ROBOTIS AI Sapiens K1 Rev.1** humanoid to finish an obstacle course in simulation as fast and as cleanly as you can.

@@ -1,0 +1,17 @@
+timestamp,run,mode,policy,L,low_hurdle_h,high_hurdle_h,status,lap_time_s,split_1_rough_s,split_2_stairs_s,split_3_goal_s,split_4_hurdles_s,split_5_to_finish_s,goal_scored,bonus,bonus_time_s,wall_hits,respawns,fail_reason,fail_x,fail_y
+2026-12-15T18:43:51,1,custom,record_policy.py:make_policy,9.333,0.143,0.35,finished,87.98,14.82,16.24,32.74,20.12,4.06,1,0,,0,0,,nan,nan
+2026-12-15T18:44:00,2,custom,record_policy.py:make_policy,9.333,0.143,0.35,finished,91.58,15.82,15.50,34.74,21.46,4.06,1,0,,0,0,,nan,nan
+2026-12-15T18:44:03,3,custom,record_policy.py:make_policy,9.333,0.143,0.35,finished,92.40,17.14,16.40,33.06,21.64,4.16,1,0,,1,0,,nan,nan
+2026-12-15T18:44:23,4,custom,record_policy.py:make_policy,9.333,0.143,0.35,finished,100.18,18.96,18.30,35.40,23.20,4.32,1,0,,2,1,,nan,nan
+2026-12-15T18:44:43,5,custom,record_policy.py:make_policy,9.333,0.143,0.35,finished,107.52,20.32,18.68,37.26,26.64,4.62,1,0,,0,0,,nan,nan
+2026-12-15T18:44:45,6,custom,record_policy.py:make_policy,9.333,0.143,0.35,finished,108.58,19.32,19.36,36.94,28.44,4.52,1,0,,6,2,,nan,nan
+2026-12-15T18:44:59,7,custom,record_policy.py:make_policy,9.333,0.143,0.35,finished,113.92,16.84,12.64,34.32,45.56,4.56,1,0,,13,4,,nan,nan
+2026-12-15T18:45:57,8,custom,record_policy.py:make_policy,9.333,0.143,0.35,finished,136.60,16.48,16.50,77.32,22.06,4.24,1,0,,16,0,,nan,nan
+2026-12-15T18:46:15,9,custom,record_policy.py:make_policy,9.333,0.143,0.35,finished,143.84,16.48,16.98,33.92,72.24,4.22,1,0,,24,3,,nan,nan
+2026-12-15T18:46:26,10,custom,record_policy.py:make_policy,9.333,0.143,0.35,finished,148.20,18.26,16.62,86.84,22.16,4.32,1,0,,6,0,,nan,nan
+2026-12-15T18:46:47,11,custom,record_policy.py:make_policy,9.333,0.143,0.35,finished,155.86,17.50,16.52,37.22,80.24,4.38,1,0,,13,3,,nan,nan
+2026-12-15T18:48:08,12,custom,record_policy.py:make_policy,9.333,0.143,0.35,finished,187.52,18.26,17.64,35.30,111.92,4.40,1,0,,32,7,,nan,nan
+2026-12-15T18:48:31,13,custom,record_policy.py:make_policy,9.333,0.143,0.35,finished,198.06,19.34,18.06,38.22,117.98,4.46,1,0,,27,5,,nan,nan
+2026-12-15T18:52:39,14,custom,record_policy.py:make_policy,9.333,0.143,0.35,finished,297.20,17.82,18.02,37.58,219.26,4.52,1,0,,62,14,,nan,nan
+2026-12-15T18:54:50,15,custom,record_policy.py:make_policy,9.333,0.143,0.35,finished,361.40,16.36,13.60,288.94,38.24,4.26,1,0,,39,1,,nan,nan
+2026-12-15T18:56:41,16,custom,record_policy.py:make_policy,9.333,0.143,0.35,finished,406.04,15.70,14.90,315.12,56.30,4.02,1,0,,59,2,,nan,nan

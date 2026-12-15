@@ -1,0 +1,6 @@
+=== course summary ===
+runs: 48   lap completed: 46/48   goal scored: 46/48   bonus: 0/48
+lap time [s]: mean 113.0  std 55.0  min 84.6  max 453.8   (1.88 min)
+mean splits [s]: 1_rough 19.1  2_stairs 19.6  3_goal 45.5  4_hurdles 24.2  5_to_finish 4.6
+wall hits: mean 6.0 (max 79)   respawns: mean 0.1 (max 2)
+  2 x dnf: missed 3_goal,4_hurdles

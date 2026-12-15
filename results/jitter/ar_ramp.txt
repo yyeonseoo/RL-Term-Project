@@ -1,0 +1,6 @@
+=== course summary ===
+runs: 16   lap completed: 16/16   goal scored: 16/16   bonus: 0/16
+lap time [s]: mean 166.9  std 46.9  min 108.8  max 282.9   (2.78 min)
+mean splits [s]: 1_rough 26.2  2_stairs 19.8  3_goal 84.5  4_hurdles 30.7  5_to_finish 5.6
+wall hits: mean 10.1 (max 43)   respawns: mean 0.8 (max 3)
+[jitter] saved 16271 steps -> /data/kw_rl_termprj_2026_public/results/jitter/ar_ramp.npz

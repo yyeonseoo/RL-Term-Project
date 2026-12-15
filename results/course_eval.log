@@ -1,0 +1,56 @@
+[activate] Python 3.11.18 at /data/kw_rl_termprj_2026/.venv
+===== batch 1 / 6 (48 runs) =====
+[course] sim    420s  done 47/48  wall  1076s
+[course] sim    450s  done 47/48  wall  1150s
+
+=== course summary ===
+runs: 48   lap completed: 48/48   goal scored: 48/48   bonus: 0/48
+lap time [s]: mean 117.9  std 56.6  min 80.0  max 420.4   (1.97 min)
+mean splits [s]: 1_rough 18.1  2_stairs 18.9  3_goal 50.4  4_hurdles 26.0  5_to_finish 4.5
+wall hits: mean 4.8 (max 43)   respawns: mean 0.3 (max 3)
+===== batch 2 / 6 (48 runs) =====
+[course] sim    510s  done 47/48  wall  1302s
+
+=== course summary ===
+runs: 48   lap completed: 47/48   goal scored: 47/48   bonus: 0/48
+lap time [s]: mean 115.3  std 59.0  min 86.3  max 480.1   (1.92 min)
+mean splits [s]: 1_rough 18.6  2_stairs 19.0  3_goal 47.9  4_hurdles 25.3  5_to_finish 4.6
+wall hits: mean 3.9 (max 61)   respawns: mean 0.3 (max 3)
+  1 x dnf: stuck (no progress)
+===== batch 3 / 6 (48 runs) =====
+[course] sim    510s  done 47/48  wall  1353s
+
+=== course summary ===
+runs: 48   lap completed: 46/48   goal scored: 46/48   bonus: 0/48
+lap time [s]: mean 113.0  std 55.0  min 84.6  max 453.8   (1.88 min)
+mean splits [s]: 1_rough 19.1  2_stairs 19.6  3_goal 45.5  4_hurdles 24.2  5_to_finish 4.6
+wall hits: mean 6.0 (max 79)   respawns: mean 0.1 (max 2)
+  2 x dnf: missed 3_goal,4_hurdles
+===== batch 4 / 6 (48 runs) =====
+[course] sim    510s  done 47/48  wall   777s
+
+=== course summary ===
+runs: 48   lap completed: 47/48   goal scored: 47/48   bonus: 0/48
+lap time [s]: mean 102.7  std 14.3  min 87.7  max 150.8   (1.71 min)
+mean splits [s]: 1_rough 19.0  2_stairs 18.0  3_goal 35.9  4_hurdles 25.0  5_to_finish 4.8
+wall hits: mean 4.4 (max 61)   respawns: mean 0.5 (max 4)
+  1 x dnf: missed 3_goal,4_hurdles
+===== batch 5 / 6 (48 runs) =====
+[course] sim    300s  done 47/48  wall   408s
+[course] sim    330s  done 47/48  wall   446s
+
+=== course summary ===
+runs: 48   lap completed: 48/48   goal scored: 48/48   bonus: 0/48
+lap time [s]: mean 107.9  std 31.3  min 83.7  max 293.4   (1.80 min)
+mean splits [s]: 1_rough 18.2  2_stairs 18.9  3_goal 40.1  4_hurdles 26.2  5_to_finish 4.5
+wall hits: mean 3.5 (max 34)   respawns: mean 0.5 (max 5)
+===== batch 6 / 6 (48 runs) =====
+[course] sim    480s  done 47/48  wall   659s
+
+=== course summary ===
+runs: 48   lap completed: 47/48   goal scored: 47/48   bonus: 0/48
+lap time [s]: mean 109.6  std 32.5  min 82.8  max 313.8   (1.83 min)
+mean splits [s]: 1_rough 18.4  2_stairs 19.1  3_goal 41.9  4_hurdles 25.5  5_to_finish 4.6
+wall hits: mean 3.9 (max 39)   respawns: mean 0.4 (max 4)
+  1 x dnf: missed 3_goal,4_hurdles
+COURSE_DONE
