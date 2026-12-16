@@ -6,13 +6,11 @@
 set -eo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 source "$ROOT/activate.sh"        # .venv 활성화 + mission/ 으로 이동
-export MYDRV_VERSION=v5           # 최종 드라이버 (course/driver.py)
-POLICY="$ROOT/models/final_ar0.5.pt"  # 최종 정책: 행동 변화 벌점 0.5로 처음부터 5300번 학습
+args=(--policy "$ROOT/course/demo_policy.py:make_policy"
+      --driver "$ROOT/course/driver.py:make_driver"
+      --spawn-noise 0 --fall respawn --auto-respawn 1 --csv "$ROOT/demo_runs.csv")
 if [ "${1:-}" = "--no-viewer" ]; then
   shift
-  python scripts/run_course.py --checkpoint-file "$POLICY" --driver "$ROOT/course/driver.py:make_driver" \
-    --no-viewer --runs 1 --fall respawn --spawn-noise 0 --csv "$ROOT/demo_runs.csv" "$@"
-else
-  python scripts/run_course.py --checkpoint-file "$POLICY" --driver "$ROOT/course/driver.py:make_driver" \
-    --auto-respawn 1 --csv "$ROOT/demo_runs.csv" "$@"
+  args+=(--no-viewer --runs 1)
 fi
+exec python scripts/run_course.py "${args[@]}" "$@"
